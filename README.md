@@ -54,3 +54,5 @@ The analysis evaluates fixed training-budget fractions (10%, 20%, and 50%), best
 `analysis/compute_descriptors.py` evaluates the Gaussian statistics from explicit activation and derivative formulas. Rank-table reproduction uses the fixed descriptor tables in `data/reference/`.
 
 Raw datasets, model checkpoints, and newly generated training outputs are excluded from version control. Dependency files list the required packages; `analysis/show_environment.py` prints the installed package versions and platform.
+
+Table 9: run python `analysis/reproduce_table9_bootstrap.py` (seed 20261101, pinned versions); outputs go to `analysis/generated/`.
