@@ -1,0 +1,7 @@
+# Versions used to generate the reported analysis (Python 3.12.3).
+# Pinned so that the fixed bootstrap seed in
+# analysis/reproduce_table9_bootstrap.py gives identical endpoints.
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+matplotlib==3.11.2
