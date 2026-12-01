@@ -14,6 +14,8 @@ Open `Reproduce_Results.ipynb` from the repository root and run its cells in ord
 
 The notebook regenerates per-run and per-function summaries, rank correlations, the Fashion-MNIST no-BN bootstrap and ten-setting permutation calculations, Gaussian descriptors, and the five PDF figures. Analysis tables are written to `analysis/generated/`; plots are written to `figures/`. The four original-panel plots retain their original nine-setting layout; the later Fashion-MNIST no-BN experiment and additional-function panel are included in the tabular analysis.
 
+The exploratory descriptor comparison comprised 9,112 unique statistics: 4,400 valid scale pairs for (R_A), 4,400 for (R_B), and 312 non-ratio candidates (140 cached (A(s)) values, 140 cached (B(s)) values, and 32 previously tabulated descriptors), after removing duplicate names.
+
 `analysis/top_performers/reproduce_tables.py` separately reproduces the top-performing-function analysis from its accompanying input tables.
 
 ## Run training
