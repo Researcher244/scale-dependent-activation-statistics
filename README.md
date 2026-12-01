@@ -58,3 +58,5 @@ The analysis evaluates fixed training-budget fractions (10%, 20%, and 50%), best
 Raw datasets, model checkpoints, and newly generated training outputs are excluded from version control. Dependency files list the required packages; `analysis/show_environment.py` prints the installed package versions and platform.
 
 Table 9: run python `analysis/reproduce_table9_bootstrap.py` (seed 20261101, pinned versions); outputs go to `analysis/generated/`.
+
+The original-panel rank tables (Tables 4–5) use the fixed descriptors in data/reference/original_panel_descriptors.csv, read by analysis/reproduce_rank_tables.py. The separate top-performers analysis uses analysis/top_performers/predictors.csv and is reproduced by analysis/top_performers/reproduce_tables.py. The two stored representations differ in the precision of some near-tied (f'(0)) values, which affects their average ranks.
