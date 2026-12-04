@@ -1,0 +1,26 @@
+{
+  "experiment": "fashionmnist_bn35",
+  "draws": 10000000,
+  "batch_size": 10000,
+  "master_seed": 777,
+  "seed_policy": "numpy.random.SeedSequence(master_seed).spawn(draws // batch); one default_rng per batch",
+  "undefined_replicates": 0,
+  "delta_ci_2_5": 0.004336495829858358,
+  "delta_ci_97_5": 0.7535178847980278,
+  "share_delta_at_or_below_zero": 0.0225509,
+  "share_delta_at_or_below_zero_mc_se": 4.6949288502798414e-05,
+  "delta_ci_2_5_by_tenth": [
+    0.004290918506917719,
+    0.004418055474373907,
+    0.0045402711327448015,
+    0.00441392164208601,
+    0.0043990448227933104,
+    0.0042486225356639816,
+    0.004246494671036314,
+    0.003843801226421325,
+    0.00426037868115947,
+    0.004551935262504747
+  ],
+  "delta_ci_2_5_mc_se_of_pooled_estimate": 6.400025880986698e-05,
+  "reported_10000_draw_delta_ci_2_5": 0.00137179905187
+}
