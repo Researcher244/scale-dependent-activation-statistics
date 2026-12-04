@@ -49,22 +49,21 @@ SETTINGS = [
     ("fashionmnist_nonorm10", "Fashion no-BN10"),
 ]
 
-# Historical values transcribed from the submitted manuscript's Table 9.
+# Values printed in Table 9 of the current (revised) manuscript.
 # These are comparison columns only; regenerated values below are computed
 # from the deposited run outcomes and the selected seed.
 PUBLISHED = {
-    "mnist_bn10": {"tau_b": .766, "ra_lo": .776, "ra_hi": .969, "delta_lo": .044, "delta_hi": .938},
-    "mnist_bn35": {"tau_b": .757, "ra_lo": .749, "ra_hi": .964, "delta_lo": .037, "delta_hi": .778},
-    "cifar10_bn30": {"tau_b": .677, "ra_lo": .564, "ra_hi": .936, "delta_lo": .090, "delta_hi": 1.004},
-    "cifar10_bn40": {"tau_b": .509, "ra_lo": .319, "ra_hi": .860, "delta_lo": .043, "delta_hi": .873},
-    "fashionmnist_bn35": {"tau_b": .801, "ra_lo": .765, "ra_hi": .977, "delta_lo": .006, "delta_hi": .748},
-    "mnist_nonorm10": {"tau_b": .648, "ra_lo": .522, "ra_hi": .939, "delta_lo": -.351, "delta_hi": .501},
-    "mnist_nonorm15": {"tau_b": .517, "ra_lo": .330, "ra_hi": .890, "delta_lo": -.559, "delta_hi": .030},
-    "cifar10_nonorm15": {"tau_b": .373, "ra_lo": -.061, "ra_hi": .849, "delta_lo": -.929, "delta_hi": -.057},
-    "cifar10_resnet32": {"tau_b": .293, "ra_lo": -.023, "ra_hi": .739, "delta_lo": -.028, "delta_hi": .943},
+    "mnist_bn10": {"tau_b": .766, "ra_lo": .779, "ra_hi": .970, "delta_lo": .045, "delta_hi": .939},
+    "mnist_bn35": {"tau_b": .757, "ra_lo": .748, "ra_hi": .963, "delta_lo": .034, "delta_hi": .794},
+    "cifar10_bn30": {"tau_b": .677, "ra_lo": .553, "ra_hi": .937, "delta_lo": .092, "delta_hi": .999},
+    "cifar10_bn40": {"tau_b": .509, "ra_lo": .313, "ra_hi": .856, "delta_lo": .046, "delta_hi": .875},
+    "fashionmnist_bn35": {"tau_b": .801, "ra_lo": .759, "ra_hi": .978, "delta_lo": .001, "delta_hi": .757},
+    "mnist_nonorm10": {"tau_b": .648, "ra_lo": .525, "ra_hi": .936, "delta_lo": -.353, "delta_hi": .503},
+    "mnist_nonorm15": {"tau_b": .517, "ra_lo": .325, "ra_hi": .887, "delta_lo": -.562, "delta_hi": .020},
+    "cifar10_nonorm15": {"tau_b": .373, "ra_lo": -.061, "ra_hi": .846, "delta_lo": -.922, "delta_hi": -.059},
+    "cifar10_resnet32": {"tau_b": .293, "ra_lo": -.018, "ra_hi": .737, "delta_lo": -.032, "delta_hi": .950},
     "fashionmnist_nonorm10": {"tau_b": .553, "ra_lo": .421, "ra_hi": .890, "delta_lo": -.455, "delta_hi": .226},
 }
-
 
 def run_script(path: Path) -> None:
     if not path.exists():
